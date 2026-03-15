@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alke Solutions - Soluciones Tecnológicas</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <nav>
+        <a href="{% url 'home' %}">Inicio</a>
+        <a href="{% url 'about' %}">Nosotros</a>
+    </nav>
+
+    <div class="container">
+        <h1>Alke Solutions</h1>
+        <p>Somos expertos en desarrollo de software con Django y en brindar soluciones tecnológicas dinámicas para tu negocio.
+        Nuestro equipo de desarrolladores altamente capacitados está comprometido a ofrecer resultados de alta calidad que superen tus expectativas.
+        </p>
+    </div>
+
+    <div class="container">
+        <h2>¿Quiénes Somos?</h2>
+        <img src="https://www.michaelpage.com.au/sites/michaelpage.com.au/files/styles/advice_node_desktop/public/2022-01/Software%20Developer.jpg.webp?itok=FMZ_gBBG" alt="codigo jaker">
+        <p> 
+En Alke Solutions, nos dedicamos a ofrecer servicios de desarrollo de software personalizados para satisfacer las necesidades únicas de cada cliente. 
+</p> 
+<p> Somos especialistas en Python y Django, ayudamos a empresas a escalar su tecnología con seguridad y eficiencia.
+    Nuestro equipo de expertos trabaja estrechamente contigo para entender tus objetivos y crear soluciones innovadoras que impulsen tu negocio hacia el éxito.
+</p> 
+    </div>
+
+    <div class="container">
+        <h2>Nuestros Servicios</h2>
+        <ul>
+            <li>Desarrollo Web Personalizado</li>
+            <li>Aplicaciones Móviles</li>
+            <li>Consultoría Tecnológica</li>
+            <li>Soporte y Mantenimiento</li>
+            <li>Integración de Sistemas</li>
+            <li>Desarrollo de APIs</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        <img src="https://bairesdev.mo.cloudinary.net/blog/2023/09/How-Many-Web-Developers-in-the-World-1.jpg?tx=w_1280,q_auto" alt="compu" style="max-width: 100%; height: auto; border-radius: 10px;">
+        <p>  
+Nuestro compromiso es brindarte soluciones tecnológicas de alta calidad que impulsen tu negocio hacia el éxito.
+        </p> 
+    </div>
+</body>
+</html>

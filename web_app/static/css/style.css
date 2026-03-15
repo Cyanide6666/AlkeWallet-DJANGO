@@ -1,0 +1,75 @@
+
+:root {
+    --primary: #ffffff;
+    --dark: #031926;
+    --light: #f5efeb;
+    --coffee: #5d5c61;
+    --greyblu: #c8d9e6;
+    --teal: #567cbd;
+    --navy: #2f4156;
+    --copper: #92400e;
+}
+
+body {
+    font-family: 'georgia', serif;
+    margin: 0;
+    background-color: var(--light);
+    color: var(--navy);
+    line-height: 1.6;
+}
+
+nav {
+    background: var(--navy);
+    padding: 1rem;
+    text-align: center;
+}
+
+nav a {
+    color:var(--primary);
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--greyblu);
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background: var(--primary);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    border-radius: 4px; /* Sombra fuerte para que no se vea plano */
+    border: 2px solid var(--coffee); /* Borde oscuro */
+}
+
+h1 { color: var(--teal); }
+
+.btn {
+    display: inline-block;
+    background: var(--copper);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+h2 {
+    margin-top: 30px;
+    color: var(--teal);
+}
+
+/* poner imagenes una al lado de otra */
+.fila-imagenes img {
+    width: 45%;         /* El ancho que ocuparán */
+    height: 250px;      /* altura fija a las dos */
+    border-radius: 8px; 
+    object-fit: cover;  /* corta la foto para que rellene el espacio sin aplastarse */
+    object-position: center; /* Centra el recorte para que no se corten las cabezas */
+}
